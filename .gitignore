@@ -1,0 +1,66 @@
+# ==============================================================================
+# Vector9 .gitignore — STRICT GRID LICENSE PROTECTION + JETBRAINS PROOF KEPT
+# ==============================================================================
+
+# --- STRICTLY BANNED BY GRID LICENSE.md (NEVER COMMIT) ---
+*.zst
+*.jsonl
+*.jsonl.gz
+*.parquet
+*.sqlite
+*.sqlite3
+*.duckdb
+*.duckdb.wal
+*.zip
+*.tar.gz
+
+# Root-anchored data folders (safe: won't ignore web/src/meta/ etc.)
+/stl-hackathon-2026-grid-starter/
+/grid-data/
+/raw_data/
+/meta/
+/val/
+/lol/
+/val-ability-supplements/
+/data/
+/tmp_spike/
+/web/public/data/
+series.csv
+games.csv
+
+# --- Python / ETL ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+pipeline/tmp/
+pipeline/cache/
+
+# --- Node / Next.js / Vercel ---
+node_modules/
+web/.next/
+web/out/
+web/.vercel/
+.vercel/
+*.tsbuildinfo
+npm-debug.log*
+pnpm-debug.log*
+
+# --- Secrets & OS ---
+.env
+.env.local
+.env.*.local
+.DS_Store
+Thumbs.db
+
+# --- JetBrains: KEEP .idea/, .junie/, .air/, .run/ AS HACKATHON PROOF ---
+.idea/workspace.xml
+.idea/usage.statistics.xml
+.idea/shelf/
+.idea/tasks.xml
+.idea/httpRequests/
