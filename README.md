@@ -2,12 +2,12 @@
 
 **Cloud9 x JetBrains: Sky's The Limit Hackathon 2026 — Category 1 (VALORANT Tactical Scouting, Utility Placement & Operator Profiler) + Best AI-Powered Workflow Story**
 
-Vector9 converts official GRID VALORANT & Game Changers telemetry (`817` valid series, `1,983` valid games across `13` competitive maps) into a 10-second visual pre-match scouting workbench for VCT Americas, Game Changers, and open-circuit coaches — with **zero chatbot UI**, **zero login**, and **zero Python setup** required for judges.
+Vector9 converts official GRID VALORANT & Game Changers telemetry (`817` valid series, `10` curated pro teams in the live demo) into a visual pre-match scouting workbench for VCT Americas, Game Changers, and open-circuit coaches — with **zero chatbot UI**, **zero login**, and **zero Python setup** required for judges.
 
 *(Cloud9 and Cloud9 GC are included as built-in historical benchmark and self-scout datasets alongside active VCT Americas & Game Changers rosters.)*
 
 ## Live Demo & Links
-- **Live Hosted App (Vercel):** [https://jetbrains-b5g4wt8u9-builders-d33f.vercel.app/](https://jetbrains-b5g4wt8u9-builders-d33f.vercel.app/) *(available through the Feb 3, 2027 judging period)*
+- **Live Hosted App (Vercel):** [https://jetbrains-b5g4wt8u9-builders-d33f.vercel.app/](https://jetbrains-b5g4wt8u9-builders-d33f.vercel.app/)
 - **Demo Video (YouTube, `<= 2:45`):** *To be linked upon final Devpost submission*
 - **Judge Quickstart:** [`JUDGES.md`](JUDGES.md)
 - **Metrics & Formulas:** [`METRICS.md`](METRICS.md)
@@ -23,8 +23,8 @@ Vector9 converts official GRID VALORANT & Game Changers telemetry (`817` valid s
 6. **Interactive Click-to-Counter Smoke Pin & Print Brief:** Click anywhere on the minimap to test a `450 cm` counter-smoke against real Operator kill sightlines (2D line-segment-to-circle geometry, explicitly labeled without wall-occlusion mesh) and export a clean print-ready brief via `window.print()`.
 
 ## JetBrains Tools Used
-- **PyCharm Professional** (`.idea/` project configuration and Run Configurations)
-- **JetBrains Air & Junie** (`.junie/guidelines.md`, multi-model routing across Junie Lite/Eco Mode and Claude via JetBrains AI Ultimate, documented with real session receipts and screenshots in [AI\_SHOWCASE.md](AI_SHOWCASE.md))
+- **PyCharm Professional** (`.idea/` project configuration)
+- **JetBrains Air & Junie** (`.junie/guidelines.md`, multi-model routing across Junie Lite/Eco Mode and Claude via JetBrains AI Ultimate, documented with session logs and verification records in [AI\_SHOWCASE.md](AI_SHOWCASE.md))
 
 ## Local Reproduction (From Official GRID Starter Data)
 
@@ -54,7 +54,9 @@ python pipeline/validate_etl.py
 # 5. Run web app locally
 cd web
 npm install
-npm run typecheck && npm run lint && npm test
+npm run typecheck
+npm run lint
+npm test
 npm run dev
 ```
 
