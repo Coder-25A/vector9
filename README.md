@@ -11,8 +11,8 @@ Vector9 converts official GRID VALORANT & Game Changers telemetry (`817` valid s
 - **Demo Video (YouTube, `<= 2:45`):** *To be linked upon final Devpost submission*
 - **Judge Quickstart:** [`JUDGES.md`](JUDGES.md)
 - **Metrics & Formulas:** [`METRICS.md`](METRICS.md)
-- **Data & License Policy:** [DATA\_POLICY.md](https://www.google.com/search?q=DATA_POLICY.md)
-- **AI Workflow Story (Bonus Track):** [AI\_SHOWCASE.md](https://www.google.com/search?q=AI_SHOWCASE.md)
+- **Data & License Policy:** [DATA\_POLICY.md](DATA_POLICY.md)
+- **AI Workflow Story (Bonus Track):** [AI\_SHOWCASE.md](AI_SHOWCASE.md)
 
 ## Key Capabilities
 1. **65/35 Visual-First Minimap Workbench:** HiDPI `1024x1024` official `valorant-api.com` minimaps (cached locally, never fetched at runtime), named callouts, and `All | Ground | Mid | High` 3D elevation filtering.
@@ -24,7 +24,7 @@ Vector9 converts official GRID VALORANT & Game Changers telemetry (`817` valid s
 
 ## JetBrains Tools Used
 - **PyCharm Professional** (`.idea/` project configuration and Run Configurations)
-- **JetBrains Air & Junie** (`.junie/guidelines.md`, multi-model routing across Junie Lite/Eco Mode and Claude via JetBrains AI Ultimate, documented with real session receipts and screenshots in [AI\_SHOWCASE.md](https://www.google.com/search?q=AI_SHOWCASE.md))
+- **JetBrains Air & Junie** (`.junie/guidelines.md`, multi-model routing across Junie Lite/Eco Mode and Claude via JetBrains AI Ultimate, documented with real session receipts and screenshots in [AI\_SHOWCASE.md](AI_SHOWCASE.md))
 
 ## Local Reproduction (From Official GRID Starter Data)
 
@@ -65,5 +65,5 @@ python scripts/check_no_data.py
 ```
 
 ## License & Attribution
-- **Original Code License:** MIT License ([LICENSE](https://www.google.com/search?q=LICENSE)). The MIT License applies **solely to Vector9's original source code** and does not grant rights to GRID data or third-party assets.
+- **Original Code License:** MIT License ([LICENSE](LICENSE)). The MIT License applies **solely to Vector9's original source code** and does not grant rights to GRID data or third-party assets.
 - **GRID & Third-Party Attribution:** Match data is provided by GRID. GRID event feeds are © GRID eSports GmbH and Riot Games, Inc.; supplements/indexes/metadata are © 2026 Cloud9 Esports, Inc. VALORANT is a trademark of Riot Games, Inc. Map and agent visual metadata are sourced from `valorant-api.com`. Independent hackathon project — not endorsed by Cloud9, JetBrains, or Riot Games.
